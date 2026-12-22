@@ -27,7 +27,6 @@ folder, not only `skin.xml` or `style.qss`.
 
 - `DeereDaylight/` - Deere Daylight v2 skin
 - `LateDay/` - LateDay skin and alternate style resources
-- `LateDay-tools/` - Helper scripts for LateDay assets and previews
 
 ## Compatibility
 
