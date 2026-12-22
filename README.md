@@ -7,9 +7,8 @@ open-source DJ application.
 
 | Skin | Description | Preview |
 | --- | --- | --- |
-| **Deere Daylight** | A bright, light-gray daytime adaptation of Deere, with dark text and pastel active controls. | [Preview](DeereDaylight/skin_preview.png) |
-| **Deere Daylight v2** | A higher-contrast Deere variant with vivid controls and deeper text. | [Preview](DeereDaylightv2/skin_preview.png) |
-| **LateDay** | A bright resizable skin based on the LateNight/LateDay layout, with alternate Bright Sun and Not So Classic styles. | [Bright Sun preview](LateDay/skin_preview_BrightSun.png), [Not So Classic preview](LateDay/skin_preview_NotSoClassic.png) |
+| **Deere Daylight v2** | A higher-contrast daytime adaptation of Deere, with vivid controls, deep text, and stem controls for Mixxx 2.6. | [Preview](DeereDaylight/skin_preview.png) |
+| **LateDay** | A bright resizable skin based on the LateNight/LateDay layout, with stem controls and alternate Bright Sun and Not So Classic styles. | [Bright Sun preview](LateDay/skin_preview_BrightSun.png), [Not So Classic preview](LateDay/skin_preview_NotSoClassic.png) |
 
 ## Installation
 
@@ -21,20 +20,23 @@ open-source DJ application.
 3. Restart Mixxx.
 4. Open **Preferences → Interface → Skin** and choose the installed skin.
 
-For example, to install Deere Daylight v2, copy the entire
-`DeereDaylightv2` folder, not only `skin.xml` or `style.qss`.
+For example, to install Deere Daylight v2, copy the entire `DeereDaylight`
+folder, not only `skin.xml` or `style.qss`.
 
 ## Repository layout
 
-- `DeereDaylight/` - Deere Daylight skin
-- `DeereDaylightv2/` - Deere Daylight v2 skin
+- `DeereDaylight/` - Deere Daylight v2 skin
 - `LateDay/` - LateDay skin and alternate style resources
+- `LateDay-tools/` - Helper scripts for LateDay assets and previews
 
 ## Compatibility
 
-The skin manifests identify these themes for Mixxx 2.x. Mixxx skin layouts may
-change between major releases, so always test a skin with the Mixxx version you
-use.
+These skins are updated for **Mixxx 2.6.0**. They include stem controls and
+waveforms and should be tested with that version. They are not intended for
+older Mixxx releases that do not provide the stem controls and widgets.
+
+Deere Daylight v2 is based on Deere from Mixxx 2.6.0. LateDay is based on the
+Mixxx 2.6.0 LateNight layout with its Bright Sun and Not So Classic themes.
 
 ## Credits and license
 

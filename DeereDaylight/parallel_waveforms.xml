@@ -11,8 +11,29 @@
     <Children>
 
       <WidgetGroup>
+        <RequiresStem>true</RequiresStem>
+        <Layout>horizontal</Layout>
+        <SizePolicy>min,min</SizePolicy>
+        <Children>
+          <Template src="skin:left_2state_button.xml">
+            <SetVariable name="TooltipId">show_stem_controls</SetVariable>
+            <SetVariable name="ObjectName">ToolbarButton</SetVariable>
+            <SetVariable name="MinimumSize"><Variable name="ToolbarButtonMinimumSize"/></SetVariable>
+            <SetVariable name="MaximumSize"><Variable name="ToolbarButtonMaximumSize"/></SetVariable>
+            <SetVariable name="SizePolicy"><Variable name="ToolbarButtonSizePolicy"/></SetVariable>
+            <SetVariable name="state_0_text">STEMS</SetVariable>
+            <SetVariable name="state_1_text">STEMS</SetVariable>
+            <SetVariable name="left_connection_control">[Skin],show_stem_controls</SetVariable>
+          </Template>
+        </Children>
+      </WidgetGroup>
+
+      <WidgetGroup>
         <Layout>horizontal</Layout>
         <Children>
+          <Template src="skin:stem_control.xml">
+            <SetVariable name="ChanNum">3</SetVariable>
+          </Template>
           <Template src="skin:deck_spinny.xml">
             <SetVariable name="cover">true</SetVariable>
             <SetVariable name="Size">55f,55f</SetVariable>
@@ -34,6 +55,9 @@
           <WidgetGroup>
             <Layout>horizontal</Layout>
             <Children>
+              <Template src="skin:stem_control.xml">
+                <SetVariable name="ChanNum">1</SetVariable>
+              </Template>
               <Template src="skin:deck_spinny.xml">
                 <SetVariable name="cover">true</SetVariable>
                 <SetVariable name="Size">55f,55f</SetVariable>
@@ -48,6 +72,9 @@
           <WidgetGroup>
             <Layout>horizontal</Layout>
             <Children>
+              <Template src="skin:stem_control.xml">
+                <SetVariable name="ChanNum">1</SetVariable>
+              </Template>
               <Template src="skin:deck_spinny.xml">
                 <SetVariable name="cover">true</SetVariable>
                 <SetVariable name="Size">75f,75f</SetVariable>
@@ -72,6 +99,9 @@
           <WidgetGroup>
             <Layout>horizontal</Layout>
             <Children>
+              <Template src="skin:stem_control.xml">
+                <SetVariable name="ChanNum">2</SetVariable>
+              </Template>
               <Template src="skin:deck_spinny.xml">
                 <SetVariable name="cover">true</SetVariable>
                 <SetVariable name="Size">55f,55f</SetVariable>
@@ -86,6 +116,9 @@
           <WidgetGroup>
             <Layout>horizontal</Layout>
             <Children>
+              <Template src="skin:stem_control.xml">
+                <SetVariable name="ChanNum">2</SetVariable>
+              </Template>
               <Template src="skin:deck_spinny.xml">
                 <SetVariable name="cover">true</SetVariable>
                 <SetVariable name="Size">75f,75f</SetVariable>
@@ -107,6 +140,9 @@
       <WidgetGroup>
         <Layout>horizontal</Layout>
         <Children>
+          <Template src="skin:stem_control.xml">
+            <SetVariable name="ChanNum">4</SetVariable>
+          </Template>
           <Template src="skin:deck_spinny.xml">
             <SetVariable name="cover">true</SetVariable>
             <SetVariable name="Size">55f,55f</SetVariable>

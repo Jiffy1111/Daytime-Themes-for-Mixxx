@@ -493,6 +493,11 @@ WTrackProperty[selected="false"] {
 
 
 
+/************** Waveforms *****************************************************/
+#StemChannel_ControlContainer {
+  margin: 0px 3px 0px 2px;
+}
+
 /************** Mixer  ********************************************************/
 #MixerContainer {
   qproperty-layoutAlignment: 'AlignHCenter | AlignTop';
@@ -662,6 +667,16 @@ WEffectChainPresetSelector {
     text-align: right;
     }
     WEffectChainPresetSelector#QuickEffectSelectorRight::drop-down {
+      subcontrol-origin: margin;
+      subcontrol-position: right center;
+    }
+  WEffectChainPresetSelector#StemQuickEffectSelector {
+    padding: 0px -5px 0px 2px;
+    margin: 0px;
+    text-align: left;
+    }
+    WEffectChainPresetSelector#QuickEffectSelectorRight::drop-down,
+    WEffectChainPresetSelector#StemQuickEffectSelector::drop-down {
       subcontrol-origin: margin;
       subcontrol-position: right center;
     }

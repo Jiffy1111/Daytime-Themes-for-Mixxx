@@ -16,6 +16,7 @@
         <Group><Variable name="Group"/></Group>
         <Hotcue><Variable name="number"/></Hotcue>
         <NumberStates>3</NumberStates>
+        <DndRectMargin><Variable name="DndRectMarginHotcueBtn"/></DndRectMargin>
         <DimBrightThreshold><Variable name="DimBrightThresholdHotcueBtn"/></DimBrightThreshold>
         <State>
           <Number>0</Number>

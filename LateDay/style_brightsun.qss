@@ -480,6 +480,15 @@ WTrackProperty[selected="true"],
 
 /************** Waveforms *****************************************************/
 
+#StemControls {
+  border-top: 1px solid #c7c7c7;
+  border-left: 1px solid #c6c6c6;
+  border-bottom: 1px solid #bdbdbd;
+  border-right: 1px solid #bfbfbf;
+  border-radius: 2px;
+  background-color: #ebebeb;
+}
+
 #WaveformsContainer {
   padding-bottom: 1px;
 }
@@ -1542,6 +1551,7 @@ WEffectSelector:!editable,
   }
 
 #BeatgridControls WPushButton, WPushButton#BeatgridControlsToggle,
+#StemControls WPushButton, WPushButton#StemControlsToggle,
 #DeckRow_5_LoopCuesTransport WPushButton,
 #RateControls WPushButton,
 WPushButton#PlayDeck,
@@ -1699,12 +1709,18 @@ WPushButton#LoopOut[pressed="true"],
 WPushButton#LoopAnchor[pressed="true"],
 #BeatjumpControls WPushButton[value="1"],
 #RateControls WPushButton[value="1"],
-#BeatgridControls WPushButton[pressed="true"]/*,
+#BeatgridControls WPushButton[pressed="true"],
+#StemControls WPushButton[pressed="true"]/*,
 #CueDeleteButton[pressed="true"],
 #CueSavedLoopButton[pressed="true"],
 #CueSavedLoopButton:checked*/ {
   background-color: #ff9e27;
   }
+
+/* Orange for Stem Ch Mute buttons */
+WPushButton#StemMuteButton {
+  background-color: #ff9e27;
+}
 
 /* Red */
 #EQKillButtonBox WPushButton[displayValue="1"],
@@ -1857,6 +1873,7 @@ QPushButton#pushButtonRepeatPlaylist:checked {
 
 /* Special flat/invisible buttons */
 #BeatgridControlsToggle,
+#StemControlsToggle,
 WPushButton#PlayDeck[displayValue="0"],
 WPushButton#PlayDeckMini[displayValue="0"],
 WPushButton#PlaySampler[displayValue="0"],
@@ -2382,6 +2399,19 @@ WPushButton#PlayDeck[value="0"] {
   #BeatgridControlsToggle[displayValue="1"] {
     image: url(skin:brightsun/buttons/btn__beatgrid_controls_collapse.svg) no-repeat center center;
   }
+
+#StemControlsToggle[displayValue="0"] {
+  image: url(skin:brightsun/buttons/btn__stem_controls_expand.svg) no-repeat center center;
+  }
+  #StemControlsToggle[displayValue="1"] {
+    image: url(skin:brightsun/buttons/btn__stem_controls_collapse.svg) no-repeat center center;
+  }
+#StemMuteButton[displayValue="0"] {
+  image: url(skin:brightsun/buttons/btn__stem_mute.svg) no-repeat center center;
+}
+#NoStemLabel {
+  color: #050505;
+}
 
   #BpmLockToggle[value="1"] {
     image: url(skin:brightsun/buttons/btn__bpm_locked.svg);

@@ -420,6 +420,15 @@ WLibrary {
 
 /************** Waveforms *****************************************************/
 
+#StemControls {
+  border-top: 1px solid #c9c9c9;
+  border-left: 1px solid #c9c9c9;
+  border-bottom: 1px solid #bababa;
+  border-right: 1px solid #bababa;
+  border-radius: 2px;
+  background-color: #eeeeee;
+}
+
 #WaveformsContainer {
   padding-bottom: 1px;
 }
@@ -1377,6 +1386,7 @@ WEffectSelector[highlight="1"] {  /*
 }
 
 #BeatgridControls WPushButton, WPushButton#BeatgridControlsToggle,
+#StemControls WPushButton, WPushButton#StemControlsToggle,
 #DeckRow_5_LoopCuesTransport WPushButton,
 WPushButton#PlayDeck,
 WPushButton#PreviewIndicator,
@@ -1455,8 +1465,14 @@ WCueMenuPopup QPushButton {
   background-color: #db7700;
 }
 
+/* Orange for Stem Ch Mute buttons */
+WPushButton#StemMuteButton {
+  background-color: #db7700;
+}
+
 /* Red for 'active' status */
 #BeatgridControls WPushButton[value="1"],
+#StemControls WPushButton[value="1"],
 #RateControls WPushButton[value="1"],
 #SyncDeck[value="1"],
 #SyncLeader[value="2"],
@@ -1632,6 +1648,7 @@ WPushButton#FxExpand[displayValue="0"],
 WPushButton#FxExpandOverlay[displayValue="0"],
 WPushButton#SamplerExpand[displayValue="0"],
 #BeatgridControlsToggle,
+#StemControlsToggle,
 #SamplerControlsMini WPushButton,
 #RecDot,
 /* transparent buttons, 0-4 (max button state we have currently) */
@@ -1946,6 +1963,18 @@ WPushButton#BpmLockToggle[value="1"] {
   #BeatgridControlsToggle[displayValue="1"] {
     image: url(skin:notsoclassic/buttons/btn__beatgrid_controls_collapse.svg) no-repeat center center;
   }
+#StemControlsToggle[displayValue="0"] {
+  image: url(skin:notsoclassic/buttons/btn__stem_controls_expand.svg) no-repeat center center;
+  }
+  #StemControlsToggle[displayValue="1"] {
+    image: url(skin:notsoclassic/buttons/btn__stem_controls_collapse.svg) no-repeat center center;
+  }
+#StemMuteButton[displayValue="0"] {
+  image: url(skin:notsoclassic/buttons/btn__stem_mute.svg) no-repeat center center;
+}
+#NoStemLabel {
+  color: #050505;
+}
   #BpmLockToggle[value="1"] {
     image: url(skin:notsoclassic/buttons/btn__bpm_locked.svg);
     }
