@@ -22,7 +22,7 @@
     <SignalRGBMidColor></SignalRGBMidColor>
     <SignalRGBLowColor></SignalRGBLowColor>
     <SignalColor><Variable name="DeckSignalColor"/></SignalColor>
-    <PlayPosColor>#00a600</PlayPosColor>
+    <PlayPosColor>#008c00</PlayPosColor>
     <DefaultMark>
       <Align>bottom|right</Align>
       <Color>#619dea</Color>

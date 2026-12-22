@@ -35,29 +35,29 @@
 }
 
 #DeckTextRow {
-  border-top: 0px solid #b5b5b5;
-  border-bottom: 0px solid #b5b5b5;
+  border-top: 0px solid #a6a6a6;
+  border-bottom: 0px solid #a6a6a6;
   padding-left: 3px;
 }
 #DeckTextRowSmall {
-  border: 1px solid #b5b5b5;
+  border: 1px solid #a6a6a6;
   border-width: 0px 1px 0px 1px;
   padding: 0px;
 }
 
 #ArtistKeyBpmGutter {
   qproperty-layoutAlignment: 'AlignVCenter';
-  border-top: 1px solid #b5b5b5;
+  border-top: 1px solid #a6a6a6;
 }
 
 #UpperTextRow {
   /* top 0px seems required for bottom 1px to work O_o */
-  border-top: 0px solid #b5b5b5;
-  border-bottom: 0px solid #b5b5b5;
+  border-top: 0px solid #a6a6a6;
+  border-bottom: 0px solid #a6a6a6;
 }
 
 #DeckSmall {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 #DeckSmall #TitleGutter {
@@ -69,7 +69,7 @@
 }
 
 #DeckRows {
-  border: 0px solid #b5b5b5;
+  border: 0px solid #a6a6a6;
   border-top: none;
 }
 
@@ -78,43 +78,43 @@
 }
 
 #DeckRateSliderColumn {
-  border: 0px solid #b5b5b5;
-  border-left: 2px solid #b5b5b5;
+  border: 0px solid #a6a6a6;
+  border-left: 2px solid #a6a6a6;
 }
 
 #VisualRow {
-  border-top: 1px solid #b5b5b5;
+  border-top: 1px solid #a6a6a6;
   background-color: transparent;
   margin: 0px;
 }
 
 #OverviewRow {
-  border-top: 1px solid #b5b5b5;
+  border-top: 1px solid #a6a6a6;
   background-color: transparent;
   margin: 0;
   padding: 0 2px 0 3px;
 }
 
 #ControlsRow {
-  border-top: 1px solid #b5b5b5;
+  border-top: 1px solid #a6a6a6;
   padding: 3px;
   qproperty-layoutAlignment: 'AlignBottom';
 }
 
 #MixerBorder {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 #Deck1, #Deck3 {
   border-width: 0px 2.5px 5px 0px;
   border-style: solid;
-  border-color: #b5b5b5;
+  border-color: #a6a6a6;
 }
 
 #Deck2, #Deck4 {
   border-width: 0px 0px 5px 2.5px;
   border-style: solid;
-  border-color: #b5b5b5;
+  border-color: #a6a6a6;
 }
 
 #Deck3, #Deck4 {
@@ -123,36 +123,36 @@
 
 #Sampler {
   border-style: solid;
-  border-color: #b5b5b5;
+  border-color: #a6a6a6;
   border-width: 0px 2px 0px 0px;
 }
 
 #SamplerMiddleSpacer {
   /* FIXME */
   border-style: solid;
-  border-color: #b5b5b5;
+  border-color: #a6a6a6;
   border-width: 0px 2px;
 }
 
 #Spacer22 {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 #Spacer33 {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 #TEST1 {
-  background-color: #e3d4d0;
+  background-color: #e8c9c2;
 }
 #TEST2 {
-  background-color: #e8d5d1;
+  background-color: #ecc8c1;
 }
 #TEST3 {
-  background-color: #d1e8d9;
+  background-color: #b8e6c6;
 }
 #TEST4 {
-  background-color: #b5d0ec;
+  background-color: #8fc7ee;
 }
 
 #AlignLeft {
@@ -189,13 +189,13 @@
 #SamplerRow6,
 #SamplerRow7,
 #SamplerRow8 {
-  border-color: #b5b5b5;
+  border-color: #a6a6a6;
   border-style: solid;
   border-width: 0px 0px 1px 0px;
 }
 
 #SamplerRow5 {
-  border-color: #b5b5b5;
+  border-color: #a6a6a6;
   border-style: solid;
   border-width: 1px 0px 1px 0px;
 }
@@ -213,22 +213,22 @@
 WLibraryTextBrowser,
 WTrackTableView,
 WLibrarySidebar {
-  color: #262626;
-  border: 1px solid #bcbcbc;
-  background-color: #e6e6e6;
-  alternate-background-color: #eaeaea;
+  color: #050505;
+  border: 1px solid #d8d8d8;
+  background-color: #ffffff;
+  alternate-background-color: #f2f2f2;
 /* In selected library rows this sets the color of
   * shapes in star rating delegate
   * focus border of Cover Art and Color delegates
    > See src/library/coverartdelegate.cpp: "option.palette.highlightedText().color();" */
-  selection-color: #232323;
+  selection-color: #000000;
   /* background of Color delegate in selected row */
-  selection-background-color: #b3e2f9;
+  selection-background-color: #00aaff;
 }
 /* Override the 'missing' color in Tracks > Missing,
    it's not useful there */
 #DlgMissing WTrackTableView {
-  qproperty-trackMissingColor: #262626;
+  qproperty-trackMissingColor: #050505;
 }
 
 /* Prevent OS-style checkbox from being rendered underneath the custom style. */
@@ -248,13 +248,13 @@ WLibrarySidebar::item:selected,
   color: #D6D6D6; */
   /* This is not required for painting the background,
    but it is for applying the focus outline. */
-  background-color: #b3e2f9;
+  background-color: #00aaff;
   }
   /* Highlight currentIndex which can be moved with Ctrl + arrow keys */
   WTrackTableView::item:!selected:focus {
     /* For outline to be applied, background-color must be set, too ...
        Use a value between #1F1F1F and #1A1A1A (alternate-background-color) */
-    background-color: #e8e8e8;
+    background-color: #ffffff;
     outline: 1px solid #000000;
     color: #000000;
   }
@@ -270,16 +270,16 @@ WLibrarySidebar::item:!selected:focus {
 WTrackTableView,
 /* This is for the BPM cell */
 WTrackTableView QCheckBox:focus {
-  outline: 1px solid #222222;
+  outline: 1px solid #000000;
 }
 WTrackTableView {
   /* This uses a custom qproperty to set the focus border
      for Color and Cover Art cells, 1px solid, sharp corners.
      See src/library/tableitemdelegate.cpp */
-  qproperty-focusBorderColor: #232323;
+  qproperty-focusBorderColor: #000000;
   /* This is the color used to paint the text of played tracks.
      BaseTrackTableModel::data() uses this to override Qt::ForegroundRole (QBrush). */
-  qproperty-trackPlayedColor: #919191;
+  qproperty-trackPlayedColor: #757575;
 }
 
 WTrackTableView:focus,
@@ -299,15 +299,15 @@ WBeatSpinBox,
 /* Track label inline editor */
 WTrackPropertyEditor,
 #LibraryBPMSpinBox {
-  color: #1d1d1d;
-  background-color: #f3f3f3;
-  selection-color: #d9d9d9;
-  selection-background-color: #5c5c5c;
+  color: #000000;
+  background-color: #ffffff;
+  selection-color: #f4f4f4;
+  selection-background-color: #2a2a2a;
 }
 WLibrary QLineEdit,
 WTrackPropertyEditor,
 #LibraryBPMSpinBox {
-  border: 1px solid #006596;
+  border: 1px solid #0055cc;
 }
 
 /* checkbox in library "Played" column */
@@ -339,7 +339,7 @@ WTrackPropertyEditor,
   }
   #LibraryBPMSpinBox::up-button,
   #LibraryBPMSpinBox::down-button {
-    background-color: #b3e2f9;
+    background-color: #00aaff;
     }
     #LibraryBPMSpinBox::up-button {
       image: url(skin:/icon/ic_lib_spinbox_up_white.svg) no-repeat;
@@ -362,37 +362,37 @@ QPushButton#LibraryPreviewButton:!checked {
 }
 
 QPushButton#LibraryPreviewButton:!checked:hover {
-  background-color: #eaeaea;
-  border: 1px solid #00abfd;
+  background-color: #ffffff;
+  border: 1px solid #0055cc;
 }
 
 QPushButton#LibraryPreviewButton:checked {
   image: url(skin:/icon/ic_library_preview_pause.svg);
-  background-color: #f3f3f3;
-  border: 1px solid #006596;
+  background-color: #ffffff;
+  border: 1px solid #0055cc;
 }
 
 QPushButton#LibraryPreviewButton:checked:hover {
-  border: 1px solid #00abfd;
+  border: 1px solid #0055cc;
 }
 
 /* library header row */
 WTrackTableViewHeader {
   /* Don't set a font size to pick up the system font size. */
-  color: #262626;
-  background-color: #eaeaea;
-  border-bottom: 1px solid #c1c1c1;
+  color: #050505;
+  background-color: #ffffff;
+  border-bottom: 1px solid #d4d4d4;
 }
 
 WTrackTableViewHeader::section {
   height: 1.1em;
   font-weight: bold;
   padding: 0.1em -1em 0.1em 0.1em;
-  background-color: #eaeaea;
+  background-color: #ffffff;
   border-top: none;
   border-left: none;
-  border-bottom: 1px solid #c1c1c1;
-  border-right: 1px solid #c1c1c1;
+  border-bottom: 1px solid #d4d4d4;
+  border-right: 1px solid #d4d4d4;
 }
 
 WTrackTableViewHeader::up-arrow,
@@ -412,34 +412,34 @@ WTrackTableViewHeader::down-arrow {
 WSearchLineEdit {
   margin: 0px 2px 0px 0px;
   padding: 2px;
-  border: 1px solid #949494;
-  background-color: #e7e7e7;
-  color: #262626;
+  border: 1px solid #808080;
+  background-color: #f4f4f4;
+  color: #050505;
   }
   WSearchLineEdit:focus {
     border: 1px solid #ff6600;
-    color: #232323;
-    selection-color: #bcbcbc;
-    selection-background-color: #575757;
+    color: #000000;
+    selection-color: #d8d8d8;
+    selection-background-color: #2a2a2a;
   }
   /* Clear button: see /skins/default.qss */
 
 /* library preview deck */
 #PreviewDeck {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
   margin: 0px 0px 4px 0px;
 }
 
 #PreviewDeckTextRow WLabel {
   padding: 2px;
-  color: #262626;
+  color: #050505;
   font-size: 12px/14px;
   text-transform: none;
 }
 
 #PreviewDeckVisualRow {
   qproperty-layoutSpacing: 2;
-  border-top: 1px solid #bcbcbc;
+  border-top: 1px solid #d8d8d8;
 }
 
 #PreviewDeckEjectButton[value="0"]:!hover {
@@ -448,7 +448,7 @@ WSearchLineEdit {
 }
 
 #PreviewDeckVUContainer {
-  border: 1px solid #a7a7a7;
+  border: 1px solid #6a6a6a;
   border-left: 0px;
   padding: 0px;
   margin: 0px;
@@ -482,7 +482,7 @@ WLibrarySidebar::branch:closed:!has-children:has-siblings:selected,
 WLibrarySidebar::branch:open:!has-children:!has-siblings:selected,
 WLibrarySidebar::branch:open:!has-children:has-siblings:selected {
   border-image: none;
-  background-color: #e6e6e6;
+  background-color: #ffffff;
 }
 
 /* QSplitter between WLibrarySidebar and WTrackTableView */
@@ -509,14 +509,14 @@ WLibrarySidebar::branch:open:!has-children:has-siblings:selected {
 #LibraryVerticalSplitter::handle,
 #WaveformSplitter::handle {
   image: url(skin:/image/style_handle_vertical_unchecked.svg);
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 #LibraryCoverArtSplitter::handle:pressed,
 #LibraryVerticalSplitter::handle:pressed,
 #WaveformSplitter::handle:pressed {
   image: url(skin:/image/style_handle_vertical_checked.svg);
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 #LibraryCoverArtSplitter::handle:horizontal,
@@ -534,14 +534,14 @@ WLibrarySidebar::branch:open:!has-children:has-siblings:selected {
 /* library cover art widget */
 #LibraryCoverArt {
   padding: 8px 4px 4px 4px;
-  background-color: #e6e6e6;
-  border: 1px solid #bcbcbc;
+  background-color: #ffffff;
+  border: 1px solid #d8d8d8;
 }
 
 /* Extra declaration for QRadionButton otherwise it shows up with wrong colors in Linux with Gnome */
 #LibraryFeatureControls QLabel, #LibraryFeatureControls QRadioButton {
   /* same as QTreeview */
-  color: #262626;
+  color: #050505;
   margin: 9px 5px 6px 0px;
   font-size: 12px;
 }
@@ -564,9 +564,9 @@ WLibrarySidebar::branch:open:!has-children:has-siblings:selected {
 #LibraryFeatureControls QPushButton {
   margin: 9px 3px 6px 3px;
   padding: 3px 4px;
-  color: #262626;
-  background-color: #c3c3c3;
-  border: 1px solid #949494;
+  color: #050505;
+  background-color: #d8d8d8;
+  border: 1px solid #808080;
   border-radius: 2px;
   outline: none;
   }
@@ -583,7 +583,7 @@ WLibrarySidebar::branch:open:!has-children:has-siblings:selected {
 #LibraryFeatureControls QPushButton:!enabled {
   /* buttons in "disabled" (not click-able) state. They are nearly invisible
      by default QT palette, so style accordingly */
-  color: #6c6c6c; /* Default #A3A3A3 -90L HSL*/
+  color: #5c5c5c; /* Default #A3A3A3 -90L HSL*/
   background-color: rgba(179, 179, 179, 127);
                     /* 50% #5F5F5F = RGBA#5F5F5F7F */
   border: 1px solid rgba(131, 131, 131, 127);
@@ -592,9 +592,9 @@ WLibrarySidebar::branch:open:!has-children:has-siblings:selected {
 }
 
 #LibraryFeatureControls QPushButton:hover {
-  color: #262626;
-  background-color: #b3b3b3;
-  border: 1px solid #838383;
+  color: #050505;
+  background-color: #d4d4d4;
+  border: 1px solid #6a6a6a;
   outline: none;
 }
 
@@ -610,9 +610,9 @@ QPushButton#pushButtonRepeatPlaylist:checked,
 QPushButton#pushButtonAnalyze:checked,
 QPushButton#pushButtonRecording:checked {
   /* checkbuttons in active state */
-  color: #020202;
-  background-color: #b3e2f9;
-  border: 1px solid #006596;
+  color: #000000;
+  background-color: #00aaff;
+  border: 1px solid #0055cc;
   outline: none;
 }
 
@@ -622,18 +622,18 @@ QPushButton#pushButtonAnalyze:checked:hover,
 QPushButton#pushButtonRecording:checked:hover {
   /* checkbuttons hovered over in "active" state */
   margin: 9px 3px 6px 3px;
-  color: #020202;
-  background-color: #9edaf7;
-  border: 1px solid #0080be;
+  color: #000000;
+  background-color: #0088ff;
+  border: 1px solid #003d99;
   outline: none;
 }
 
 #LibraryFeatureControls QPushButton:pressed {
   /* pushbuttons in "down" state */
   margin: 9px 3px 6px 3px;
-  color: #020202;
-  background-color: #b3e2f9;
-  border: 1px solid #006596;
+  color: #000000;
+  background-color: #00aaff;
+  border: 1px solid #0055cc;
   outline: none;
 }
 
@@ -690,10 +690,10 @@ WEffectSelector QAbstractScrollArea QScrollBar:horizontal,
 WEffectChainPresetSelector QAbstractScrollArea QScrollBar:horizontal,
 WSearchLineEdit QAbstractScrollArea QScrollBar:horizontal,
 #fadeModeCombobox QAbstractScrollArea QScrollBar:horizontal {
-  border-top: 1px solid #c1c1c1;
+  border-top: 1px solid #d4d4d4;
   min-width: 12px;
   height: 15px;
-  background-color: #e4e4e4;
+  background-color: #ffffff;
   padding: 3px;
 }
 #LibraryContainer QScrollBar:vertical,
@@ -701,10 +701,10 @@ WEffectSelector QAbstractScrollArea QScrollBar:vertical,
 WEffectChainPresetSelector QAbstractScrollArea QScrollBar:vertical,
 WSearchLineEdit QAbstractScrollArea QScrollBar:vertical,
 #fadeModeCombobox QAbstractScrollArea QScrollBar:vertical {
-  border-left: 1px solid #c1c1c1;
+  border-left: 1px solid #d4d4d4;
   min-height: 12px;
   width: 15px;
-  background-color: #e4e4e4;
+  background-color: #ffffff;
   padding: 3px;
 }
 /* "add-page" and "sub-page" are the gutter of the scrollbar */
@@ -726,7 +726,7 @@ WEffectChainPresetSelector QAbstractScrollArea QScrollBar::handle:horizontal,
 WSearchLineEdit QAbstractScrollArea QScrollBar::handle:horizontal,
 #fadeModeCombobox QAbstractScrollArea QScrollBar::handle:horizontal {
   min-width: 25px;
-  background-color: #b3b3b3;
+  background-color: #d4d4d4;
   border-radius: 3px;
   border: none;
 }
@@ -736,7 +736,7 @@ WEffectChainPresetSelector QAbstractScrollArea QScrollBar::handle:vertical,
 WSearchLineEdit QAbstractScrollArea QScrollBar::handle:vertical,
 #fadeModeCombobox QAbstractScrollArea QScrollBar::handle:vertical {
   min-height: 25px;
-  background-color: #b3b3b3;
+  background-color: #d4d4d4;
   border-radius: 3px;
   border: none;
 }
@@ -750,7 +750,7 @@ WSearchLineEdit QAbstractScrollArea QScrollBar::handle:horizontal:hover,
 WSearchLineEdit QAbstractScrollArea QScrollBar::handle:vertical:hover,
 #fadeModeCombobox QAbstractScrollArea QScrollBar::handle:horizontal:hover,
 #fadeModeCombobox QAbstractScrollArea QScrollBar::handle:vertical:hover {
-  background-color: #707070;
+  background-color: #5f5f5f;
 }
 
 /* Turn off buttons */
@@ -784,8 +784,8 @@ WEffectSelector QAbstractScrollArea::corner,
 WEffectChainPresetSelector QAbstractScrollArea::corner,
 WSearchLineEdit QAbstractScrollArea::corner,
 #fadeModeCombobox QAbstractScrollArea::corner {
-  border-top: 1px solid #c1c1c1;
-  border-left: 1px solid #c1c1c1;
+  border-top: 1px solid #d4d4d4;
+  border-left: 1px solid #d4d4d4;
 }
 
 /*******************************************************************************
@@ -803,7 +803,7 @@ WSearchLineEdit QAbstractScrollArea::corner,
 
 #SkinSettingsTop {
   margin: 7px 4px 6px 6px;
-  border-bottom: 1px solid #474747;
+  border-bottom: 1px solid #000000;
 }
 
 #SkinSettingsTop > #h1 {
@@ -817,10 +817,10 @@ WSearchLineEdit QAbstractScrollArea::corner,
 #SkinSettingsCategoryButton {
   font: bold 14px/16px;
   text-align: left;
-  color: #262626;
+  color: #050505;
   background-color: none;
   margin: 0 0.2em .1em 0;
-  border: 1px solid #474747;
+  border: 1px solid #000000;
   /* revert global WPushButton border style */
   border-width: 0px 0px 1px 0px;
   border-radius: 0px;
@@ -844,7 +844,7 @@ WSearchLineEdit QAbstractScrollArea::corner,
 #SkinSettings > #h3 WPushButton:hover,
 #SkinSettingsButton:hover,
 #SkinSettingsCategoryButton:hover {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 /*******************************************************************************
@@ -856,7 +856,7 @@ WSearchLineEdit QAbstractScrollArea::corner,
 }
 
 #WaveformSplitter {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 #Mixxx, WWidget,
@@ -924,12 +924,12 @@ WOverview {
 WOverview #PassthroughLabel {
   font-size: 16px;
   font-weight: bold;
-  color: #08488c;
+  color: #004a8f;
 }
 
 /* Start spacing for Deck overview row (small waveform, option grid) */
 #OptionGrid, #ButtonGrid {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
   /*padding: 1px;*/
   qproperty-layoutSpacing: 2;
 }
@@ -944,18 +944,18 @@ WOverview #PassthroughLabel {
 /* End spacing for Deck overview row */
 
 #Waveforms {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 #WaveformZoomContainer {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
   padding: 1px;
   qproperty-layoutSpacing: 2;
 }
 
 /* Start spacing for Deck inner column (tempo slider, rate change) */
 #DeckRateSliderColumn {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
   padding: 4px;
   qproperty-layoutSpacing: 2;
 }
@@ -988,9 +988,9 @@ WOverview #PassthroughLabel {
 
 WBeatSpinBox,
 #spinBoxTransition {
-  color: #323232;
-  background-color: #e7e7e7;
-  border: 1px solid #9a9a9a;
+  color: #0a0a0a;
+  background-color: #f4f4f4;
+  border: 1px solid #7f7f7f;
   border-radius: 3px;
   font: 15px;
   }
@@ -1005,7 +1005,7 @@ WBeatSpinBox,
   #spinBoxTransition:hover,
   WBeatSpinBox:focus,
   #spinBoxTransition:focus {
-    border: 1px ridge #015d8d;
+    border: 1px ridge #004a8f;
   }
   WBeatSpinBox::down-button,
   #spinBoxTransition::down-button {
@@ -1052,7 +1052,7 @@ WBeatSpinBox,
   qproperty-layoutSpacing: 5;
   border-width: 0px 0px 3px 0px;
   border-style: solid;
-  border-color: #b5b5b5;
+  border-color: #a6a6a6;
 }
 
 #ToolBarLeft {
@@ -1106,7 +1106,7 @@ WBeatSpinBox,
 }
 
 #ArtistKeyBpmGutterSmall {
-  border-top: 1px solid #b5b5b5;
+  border-top: 1px solid #a6a6a6;
 }
 
 #BPMGutter, #PositionGutter {
@@ -1139,7 +1139,7 @@ WTrackProperty:hover {
 #BpmKeyEditTriggerRow[value="1"] {
   qproperty-layoutAlignment: 'AlignCenter';
   /* emphasize active widget */
-  border: 1px solid #7d7d7d;
+  border: 1px solid #666666;
   border-left: 0px;
 }
 
@@ -1147,7 +1147,7 @@ WTrackProperty:hover {
   /* emphasize active widget */
   border: 1px solid #ff6600;
   border-right: 0px;
-  color: #232323;
+  color: #000000;
   qproperty-layoutSpacing: 2;
 }
 
@@ -1163,7 +1163,7 @@ WTrackProperty:hover {
 
 #BpmKeyEditRowControls {
   /* Make room between buttons */
-  background-color: #d6d6d6;
+  background-color: #ffffff;
   padding-left: 1px;
   padding-right: 1px;
   margin-right: 2px;
@@ -1247,7 +1247,7 @@ WTrackProperty:hover {
 }
 
 #BpmKeyTextSmall {
-  border: 1px solid #b5b5b5;
+  border: 1px solid #a6a6a6;
   border-width: 0px 0px 0px 1px;
   padding: 0px 2px 0px 2px;
 }
@@ -1268,7 +1268,7 @@ WTrackProperty:hover {
 }
 
 #EffectUnitNameRow {
-  border-bottom: 1px solid #b5b5b5;
+  border-bottom: 1px solid #a6a6a6;
   background-color: transparent;
   margin: 0px;
 }
@@ -1307,7 +1307,7 @@ WEffectChainPresetButton::menu-indicator {
 }
 
 #EffectUnitFiller {
-  border: 1px solid #b5b5b5;
+  border: 1px solid #a6a6a6;
   border-width: 1px 0px 0px 0px;
 }
 
@@ -1321,7 +1321,7 @@ WEffectChainPresetButton::menu-indicator {
 }
 
 #EffectHighlightable[highlight="1"] {
-  border: 2px solid #0081bd;
+  border: 2px solid #0066bb;
   padding: 1px 2px 1px 2px;
 }
 
@@ -1339,12 +1339,12 @@ WEffectChainPresetButton::menu-indicator {
 }
 
 #EffectUnitControls {
-  border: 1px solid #b5b5b5;
+  border: 1px solid #a6a6a6;
   border-width: 0px 0px 0px 1px;
   qproperty-layoutSpacing: 2;
   padding: 0px 0px 1px 0px;
   qproperty-layoutAlignment: 'AlignHCenter | AlignTop';
-  background-color: #d6d6d6; /*
+  background-color: #ffffff; /*
   background-color: #664971;  */
 }
 
@@ -1429,26 +1429,26 @@ WEffectChainPresetButton::menu-indicator {
 }
 
 #MainDecks, #MainDeckContainer {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 #LeftGutter, #RightGutter {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 #Deck1, #Deck2, #Deck3, #Deck4 {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 WWidget, WLabel {
   /* All labels should default to a grey that is readable on black. */
-  color: #262626;
+  color: #050505;
   font-size: 12px;
 }
 
 /* Track text, etc. should be in the deck color. */
 #Deck1 WLabel, #Deck2 WLabel, #Deck3 WLabel, #Deck4 WLabel {
-  color: #262626;
+  color: #050505;
 }
 
 WNumberRate {
@@ -1460,17 +1460,17 @@ WNumberRate {
 
 #Mixer {
   qproperty-layoutAlignment: 'AlignTop';
-  background-color: #d6d6d6;
+  background-color: #ffffff;
   margin: 0px 2.5px 5px 2.5px;
   padding: 0px 0px 3px 0px;
 }
 
 #DeckMixer {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 #CircleButton, #QuickEffectKillButton {
-  border: 3px solid #a7a7a7;
+  border: 3px solid #6a6a6a;
   border-radius: 2px;
 }
 
@@ -1489,7 +1489,7 @@ WNumberRate {
   }
 
 #SmallCircleButton {
-  border: 2px solid #a7a7a7;
+  border: 2px solid #6a6a6a;
   border-radius: 1px;
 }
 
@@ -1546,7 +1546,7 @@ WNumberRate {
 }
 
 WVuMeter, #PeakIndicator {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 /* Starrating for tracks loaded in decks */
@@ -1554,19 +1554,19 @@ WStarRating {
   margin            : 5px 5px 0px 0px;
   border            : 0px solid #000000;
   padding           : 2px;
-  color             : #262626;
+  color             : #050505;
   background-color  : none;
 }
 
 #SampleDecksContainer {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 #MicrophonesContainer {
 }
 
 #MicAuxRack {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
   margin-bottom: 4px;
   qproperty-layoutSpacing: 3;
 }
@@ -1578,7 +1578,7 @@ WStarRating {
 
 #MicAuxContainer, #MicDuckingContainer {
   margin: 0px;
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 #MicAuxContainer {
@@ -1609,20 +1609,20 @@ WStarRating {
 
 #LibraryContainer {
   qproperty-layoutAlignment: 'AlignLeft | AlignVCenter';
-  background-color: #e4e4e4;
+  background-color: #ffffff;
   padding-top: 2px;
 }
 
 #LibrarySplitter {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 
 #EffectRackContainer {
-  background-color: #d6d6d6;
+  background-color: #ffffff;
 }
 
 #EffectUnitsRow {
-  border: 1px solid #b5b5b5;
+  border: 1px solid #a6a6a6;
   border-width: 0px 0px 5px 0px;
 }
 
@@ -1698,9 +1698,9 @@ WPushButton,
 WEffectChainPresetButton,
 #BpmLockToggle[value="1"],
 #LoopAnchor[value="1"] {
-    color: #262626;
-    background-color: #c3c3c3;
-    border: 1px solid #949494;
+    color: #050505;
+    background-color: #d8d8d8;
+    border: 1px solid #808080;
     border-radius: 2px;
     outline: none;
 }
@@ -1710,22 +1710,22 @@ WPushButton:hover,
 WEffectChainPresetButton:hover,
 #BpmLockToggle[value="1"]:hover,
 #LoopAnchor[value="1"]:hover {
-    color: #262626;
-    background-color: #b3b3b3;
-    border: 1px solid #838383;
+    color: #050505;
+    background-color: #d4d4d4;
+    border: 1px solid #6a6a6a;
 }
 
 /*"Pressed" state*/
 WPushButton[value="1"],
 WPushButton[value="2"],
 #PlayToggle[value="1"] {
-    color: #020202;
+    color: #000000;
     background-color: #00aaff;
     border: 1px solid #0055cc;
 }
 WPushButton#SyncLeader[value="1"] {
-    background-color: #c3c3c3;
-    border: 1px solid #0092d9;
+    background-color: #d8d8d8;
+    border: 1px solid #0077dd;
 }
 WPushButton#SyncLeader[value="0"] {
   image: url(skin:/icon/ic_sync_leader_off.svg) no-repeat center center;
@@ -1738,7 +1738,7 @@ WPushButton#SyncLeader[value="2"] {
 WPushButton[value="1"]:hover,
 WPushButton[value="2"]:hover,
 #PlayToggle[value="1"]:hover {
-    color: #020202;
+    color: #000000;
     background-color: #0088ff;
     border: 1px solid #003d99;
 }
@@ -1747,7 +1747,7 @@ WPushButton[value="2"]:hover,
 #EffectEnableButton[value="1"],
 #FxAssignmentButton[value="1"],
 #EffectButton[value="1"] {
-    color: #020202;
+    color: #000000;
     background-color: #00aaff;
     border: 2px solid #0055cc;
     border-radius: 2px;
@@ -1755,7 +1755,7 @@ WPushButton[value="2"]:hover,
 #EffectEnableButton[value="1"]:hover,
 #FxAssignmentButton[value="1"]:hover,
 #EffectButton[value="1"]:hover {
-    color: #020202;
+    color: #000000;
     background-color: #0088ff;
     border: 2px solid #003d99;
     border-radius: 2px;
@@ -1766,7 +1766,7 @@ WPushButton[value="2"]:hover,
 }
 
 #HotcueButton[light="true"] {
-    color: #1f1e1e;
+    color: #050505;
 }
 #HotcueButton[light="true"][type="loop"] {
   image: url(skin:/icon/ic_hotcue_loop_dark_48px.svg) no-repeat center center;
@@ -1794,23 +1794,23 @@ WPushButton#PreviewIndicator {
 /* Blue border for Play buttons when previewing from
   Cue or Hotcue */
 WPushButton#PreviewIndicator[value="1"] {
-  border: 2px solid #0080be;
+  border: 2px solid #003d99;
 }
 WPushButton#PreviewIndicator[value="0"] {
   border: none;
 }
 
 #ToolbarButton[value="1"] {
-    color: #262626;
-    background-color: #b7b7b7;
-    border: 3px solid #006596;
+    color: #050505;
+    background-color: #ababab;
+    border: 3px solid #0055cc;
     border-radius: 3px;
 }
 
 #SkinSectionToggleButton[value="1"]:hover {
-    color: #262626;
-    background-color: #b3b3b3;
-    border: 3px solid #0080be;
+    color: #050505;
+    background-color: #d4d4d4;
+    border: 3px solid #003d99;
     border-radius: 3px;
 }
 
@@ -1825,11 +1825,11 @@ do not highlight either state. */
 
 #EffectUnitMixModeButton[value="0"]:hover,
 #EffectUnitMixModeButton[value="1"]:hover {
-    background-color: #b3b3b3;
+    background-color: #d4d4d4;
 }
 
 #EffectUnitMixModeButton[value="1"] {
-    background-color: #c3c3c3;
+    background-color: #d8d8d8;
 }
 
 
@@ -1848,9 +1848,9 @@ do not highlight either state. */
 #OrientationButtonDeck4[value="2"],
 #OrientationButtonAux[value="1"],
 #OrientationButtonSampler[value="1"] {
-    color: #262626;
-    background-color: #c3c3c3;
-    border: 1px solid #949494;
+    color: #050505;
+    background-color: #d8d8d8;
+    border: 1px solid #808080;
     border-radius: 2px;
     outline: none;
 }
@@ -1861,9 +1861,9 @@ do not highlight either state. */
 #OrientationButtonDeck4[value="2"]:hover,
 #OrientationButtonAux[value="1"]:hover,
 #OrientationButtonSampler[value="1"]:hover {
-    color: #262626;
-    background-color: #b3b3b3;
-    border: 0px solid #838383;
+    color: #050505;
+    background-color: #d4d4d4;
+    border: 0px solid #6a6a6a;
 }
 
 /* Highlight xfader special positions != default */
@@ -1879,9 +1879,9 @@ do not highlight either state. */
 #OrientationButtonAux[value="2"],
 #OrientationButtonSampler[value="0"],
 #OrientationButtonSampler[value="2"] {
-    color: #020202;
-    background-color: #b3e2f9;
-    border: 0px solid #006596;
+    color: #000000;
+    background-color: #00aaff;
+    border: 0px solid #0055cc;
     border-radius: 2px;
     outline: none;
 }
@@ -1898,9 +1898,9 @@ do not highlight either state. */
 #OrientationButtonAux[value="2"]:hover,
 #OrientationButtonSampler[value="0"]:hover,
 #OrientationButtonSampler[value="2"]:hover {
-    color: #020202;
-    background-color: #9edaf7;
-    border: 0px solid #0080be;
+    color: #000000;
+    background-color: #0088ff;
+    border: 0px solid #003d99;
 }
 
 /* Special case SamplerPlayButtonRepeating controls
@@ -1909,15 +1909,15 @@ do not highlight either state. */
 */
 
 #SamplerPlayButtonRepeating[value="1"] {
-    color: #711ada;
-    background-color: #b787f1;
-    border: 0px solid #711ada;
+    color: #6a0dad;
+    background-color: #9b4dff;
+    border: 0px solid #6a0dad;
 }
 
 #SamplerPlayButtonRepeating[value="1"]:hover {
-    color: #5900cd;
-    background-color: #8b32ff;
-    border: 0px solid #8b32ff;
+    color: #5200b3;
+    background-color: #7b22e0;
+    border: 0px solid #7b22e0;
 }
 
 /* Special case link_type button for effect parameters
@@ -1935,91 +1935,91 @@ do not highlight either state. */
     margin: 1px 4px;
     qproperty-layoutSpacing: 1;
     border-radius: 2px;
-    background-color: #dfdfdf;
+    background-color: #f4f4f4;
 }
 
 #EffectSlotParameterLinkTypeButton[value="2"] {
     color: none;
     background-color: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
-                                      stop: 0 #b3e2f9,
-                                      stop: 0.33 #b3e2f9,
-                                      stop: 0.34 #c3c3c3,
-                                      stop: 0.66 #c3c3c3,
-                                      stop: 0.67 #c3c3c3,
-                                      stop: 1 #c3c3c3);
+                                      stop: 0 #00aaff,
+                                      stop: 0.33 #00aaff,
+                                      stop: 0.34 #d8d8d8,
+                                      stop: 0.66 #d8d8d8,
+                                      stop: 0.67 #d8d8d8,
+                                      stop: 1 #d8d8d8);
 
-    border: 0px solid #006596;
+    border: 0px solid #0055cc;
 }
 
 #EffectSlotParameterLinkTypeButton[value="2"]:hover {
     color: none;
     background-color: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
-                                      stop: 0 #9edaf7,
-                                      stop: 0.33 #9edaf7,
-                                      stop: 0.34 #b3b3b3,
-                                      stop: 0.66 #b3b3b3,
-                                      stop: 0.67 #b3b3b3,
-                                      stop: 1 #b3b3b3);
-    border: 0px solid #0080be;
+                                      stop: 0 #0088ff,
+                                      stop: 0.33 #0088ff,
+                                      stop: 0.34 #d4d4d4,
+                                      stop: 0.66 #d4d4d4,
+                                      stop: 0.67 #d4d4d4,
+                                      stop: 1 #d4d4d4);
+    border: 0px solid #003d99;
 }
 
 #EffectSlotParameterLinkTypeButton[value="3"] {
     color: none;
     background-color: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
-                                      stop: 0 #c3c3c3,
-                                      stop: 0.33 #c3c3c3,
-                                      stop: 0.34 #c3c3c3,
-                                      stop: 0.66 #c3c3c3,
-                                      stop: 0.67 #b3e2f9,
-                                      stop: 1 #b3e2f9);
-    border: 0px solid #006596;
+                                      stop: 0 #d8d8d8,
+                                      stop: 0.33 #d8d8d8,
+                                      stop: 0.34 #d8d8d8,
+                                      stop: 0.66 #d8d8d8,
+                                      stop: 0.67 #00aaff,
+                                      stop: 1 #00aaff);
+    border: 0px solid #0055cc;
 }
 
 
 #EffectSlotParameterLinkTypeButton[value="3"]:hover {
     color: none;
     background-color: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
-                                      stop: 0 #b3b3b3,
-                                      stop: 0.33 #b3b3b3,
-                                      stop: 0.34 #b3b3b3,
-                                      stop: 0.66 #b3b3b3,
-                                      stop: 0.67 #9edaf7,
-                                      stop: 1 #9edaf7);
-    border: 0px solid #0080be;
+                                      stop: 0 #d4d4d4,
+                                      stop: 0.33 #d4d4d4,
+                                      stop: 0.34 #d4d4d4,
+                                      stop: 0.66 #d4d4d4,
+                                      stop: 0.67 #0088ff,
+                                      stop: 1 #0088ff);
+    border: 0px solid #003d99;
 }
 
 #EffectSlotParameterLinkTypeButton[value="4"] {
     color: none;
     background-color: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
-                                      stop: 0 #b3e2f9,
-                                      stop: 0.330000 #b3e2f9,
-                                      stop: 0.340000 #c3c3c3,
-                                      stop: 0.660000 #c3c3c3,
-                                      stop: 0.670000 #b3e2f9,
-                                      stop: 1 #b3e2f9);
-    border: 0px solid #006596;
+                                      stop: 0 #00aaff,
+                                      stop: 0.330000 #00aaff,
+                                      stop: 0.340000 #d8d8d8,
+                                      stop: 0.660000 #d8d8d8,
+                                      stop: 0.670000 #00aaff,
+                                      stop: 1 #00aaff);
+    border: 0px solid #0055cc;
 }
 
 
 #EffectSlotParameterLinkTypeButton[value="4"]:hover {
     color: none;
     background-color: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
-                                      stop: 0 #9edaf7,
-                                      stop: 0.330000 #9edaf7,
-                                      stop: 0.340000 #b3b3b3,
-                                      stop: 0.660000 #b3b3b3,
-                                      stop: 0.670000 #9edaf7,
-                                      stop: 1 #9edaf7);
-    border: 0px solid #0080be;
+                                      stop: 0 #0088ff,
+                                      stop: 0.330000 #0088ff,
+                                      stop: 0.340000 #d4d4d4,
+                                      stop: 0.660000 #d4d4d4,
+                                      stop: 0.670000 #0088ff,
+                                      stop: 1 #0088ff);
+    border: 0px solid #003d99;
 }
 
 #EffectSlotParameterLinkInversionButton[value="1"] {
-    background-color: #f79e9e;
+    background-color: #ff6b6b;
     border: 1px solid #b90505;
 }
 
 #EffectSlotParameterLinkInversionButton[value="1"]:hover {
-    background-color: #f58585;
+    background-color: #ff4d4d;
     border: 1px solid #ff0808;
 }
 
@@ -2033,17 +2033,17 @@ do not highlight either state. */
 }
 
 #SampleDeckToggle[value="1"], #LibraryToggle[value="1"], #EffectRackToggle[value="1"] {
-    color: #262626;
-    background-color: #c3c3c3;
-    border: 1px solid #949494;
+    color: #050505;
+    background-color: #d8d8d8;
+    border: 1px solid #808080;
     border-radius: 2px;
     outline: none;
 }
 
 #SampleDeckToggle[value="1"]:hover, #LibraryToggle[value="1"]:hover, #EffectRackToggle[value="1"]:hover {
-    color: #262626;
-    background-color: #b3b3b3;
-    border: 0px solid #838383;
+    color: #050505;
+    background-color: #d4d4d4;
+    border: 0px solid #6a6a6a;
 }
 
 #WaveformZoomDownButton[value="0"]:!hover,
@@ -2107,8 +2107,8 @@ WSearchLineEdit::item:!selected,
 WSearchLineEdit QAbstractScrollArea,
 #fadeModeCombobox::item:!selected,
 #fadeModeCombobox QAbstractScrollArea {
-  color: #323232;
-  background-color: #e6e6e6;
+  color: #0a0a0a;
+  background-color: #ffffff;
 }
 QToolTip,
 WLibrarySidebar QMenu,
@@ -2126,7 +2126,7 @@ WSearchLineEdit QAbstractScrollArea,
 #fadeModeCombobox QAbstractScrollArea {
   border-width: 1px;
   border-style: solid;
-  border-color: #464646;
+  border-color: #383838;
   border-radius: 1px;
 }
   /* hovered items */
@@ -2158,7 +2158,7 @@ WSearchLineEdit QAbstractScrollArea,
   WSearchLineEdit::indicator:unchecked:selected,
   #fadeModeCombobox::item:selected,
   #fadeModeCombobox::indicator:unchecked:selected {
-    background-color: #bbbbbb;
+    background-color: #d4d4d4;
     color: #000000;
     /* remove OS focus indicator */
     outline: none;
@@ -2169,7 +2169,7 @@ WSearchLineEdit QAbstractScrollArea,
     WEffectChainPresetSelector QAbstractItemView,
     WSearchLineEdit QAbstractItemView {
       selection-color: #000000;
-      selection-background-color: #bbbbbb;
+      selection-background-color: #d4d4d4;
       border: 0px;
       outline: none;
     }
@@ -2205,7 +2205,7 @@ WSearchLineEdit QAbstractScrollArea,
 
 #MainMenu QMenu {
   padding: 0.08em;
-  border: 1px solid #626262;
+  border: 1px solid #2a2a2a;
   border-radius: 2px;
   }
   #MainMenu QMenu::right-arrow,
@@ -2220,9 +2220,9 @@ WSearchLineEdit QAbstractScrollArea,
 WEffectSelector:!editable,
 WEffectChainPresetSelector:!editable,
 #fadeModeCombobox:!editable {
-  color: #323232;
+  color: #0a0a0a;
   /* The 3D frame on the combo box becomes flat when you give it a border */
-  border: 1px solid #9a9a9a;
+  border: 1px solid #7f7f7f;
   border-radius: 3px;
   }
   WEffectSelector:!editable,
@@ -2241,7 +2241,7 @@ WEffectChainPresetSelector:!editable:on {
   /* If you use margin top/bottom 0, the combo box shrinks in width (go figure) and
    * names start getting cut off. Adding explicit padding improves this. */
   padding: 0px 6px;
-  background-color: #cccccc;
+  background-color: #e8e8e8;
 }
 #fadeModeCombobox {
   /* 1px is added in each dimension. 20+1+1 = 22 = button height */
@@ -2253,7 +2253,7 @@ WEffectChainPresetSelector:!editable:on {
   WEffectSelector:!editable:hover,
   WEffectChainPresetSelector:!editable:hover,
   #fadeModeCombobox:!editable:hover {
-    border: 1px ridge #015d8d;
+    border: 1px ridge #004a8f;
   }
   WEffectSelector::drop-down,
   WEffectChainPresetSelector::drop-down,
@@ -2282,7 +2282,7 @@ WEffectChainPresetSelector:!editable:on {
   WEffectSelector::checked,
   WEffectChainPresetSelector::checked,
   #fadeModeCombobox::checked {
-    color: #0b5cbb;
+    color: #0055cc;
     font-weight: bold;
   }
   WEffectSelector::indicator:checked,
@@ -2345,15 +2345,15 @@ WTrackMenu QMenu::separator,
 WLibraryTextBrowser QMenu::separator,
 QLineEdit QMenu::separator,
 QPlainTextEdit QMenu::separator {
-  border-top: 1px solid #545454;
+  border-top: 1px solid #000000;
 }
 
 WLibrarySidebar QMenu::indicator,
 WTrackTableViewHeader QMenu QCheckBox::indicator,
 WTrackMenu QMenu QCheckBox::indicator {
-  border: 1px solid #8b8b8b;
+  border: 1px solid #707070;
   border-radius: 1px;
-  background-color: #f3f3f3;
+  background-color: #ffffff;
   /* remove OS focus indicator */
   outline: none;
 }
@@ -2365,7 +2365,7 @@ WSearchRelatedTracksMenu #SearchSelectedAction::indicator {
 WLibrarySidebar QMenu::indicator:selected,
 WTrackTableViewHeader QMenu QCheckBox::indicator:selected,
 WTrackMenu QMenu QCheckBox::indicator:selected {
-  border: 1px solid #545454;
+  border: 1px solid #000000;
 }
 /* disabled menu items and checkboxes */
 #MainMenu::item:disabled,
@@ -2377,11 +2377,11 @@ WTrackMenu QMenu::item:disabled,
 WTrackMenu QMenu QCheckBox:disabled,
 QLineEdit QMenu::item:disabled,
 QPlainTextEdit QMenu::item:disabled {
-  color: #919191;
+  color: #757575;
 }
 WTrackMenu QMenu QCheckBox::indicator:disabled {
-  border: 1px solid #b5b5b5;
-  background-color: #d6d6d6;
+  border: 1px solid #a6a6a6;
+  background-color: #ffffff;
 }
 WLibrarySidebar QMenu::indicator:checked,
 WTrackTableViewHeader QMenu QCheckBox::indicator:checked,
@@ -2399,7 +2399,7 @@ WEffectChainPresetSelector::indicator:checked,
 WTrackMenu QMenu QCheckBox::indicator:disabled:unchecked,
 WTrackMenu QMenu QCheckBox::indicator:disabled:checked,
 WTrackMenu QMenu QCheckBox::indicator:indeterminate {
-  background-color: #e4e4e4;
+  background-color: #ffffff;
 }
 WTrackMenu QMenu QCheckBox::indicator:disabled:checked {
   image: url(skin:/icon/ic_library_checkmark_grey.svg);
@@ -2412,7 +2412,7 @@ WTrackMenu QMenu QCheckBox::indicator:disabled:indeterminate {
 }
 WTrackMenu QMenu QCheckBox::indicator:disabled:checked,
 WTrackMenu QMenu QCheckBox::indicator:disabled:unchecked {
-  border: 1px solid #b5b5b5;
+  border: 1px solid #a6a6a6;
 }
 
 /* explicitly remove icons from unchecked items otherwise
@@ -2434,11 +2434,11 @@ WEffectChainPresetSelector::indicator:unchecked:selected,
 /* widgets in cue popup menu */
 #CueLabelEdit {
   padding: 2px;
-  border: 1px solid #949494;
-  background-color: #f3f3f3;
-  color: #262626;
-  selection-color: #bcbcbc;
-  selection-background-color: #575757;
+  border: 1px solid #808080;
+  background-color: #ffffff;
+  color: #050505;
+  selection-color: #d8d8d8;
+  selection-background-color: #2a2a2a;
 }
 
 #CueDeleteButton {
@@ -2448,7 +2448,7 @@ WEffectChainPresetSelector::indicator:unchecked:selected,
   /* make the icon slightly larger than default 16px */
   qproperty-iconSize: 20px;
   qproperty-icon: url(skin:/icon/ic_delete.svg);
-  background-color: #d0d0d0;
+  background-color: #e8e8e8;
   border-radius: 2px;
   outline: none;
 }
@@ -2460,17 +2460,17 @@ WEffectChainPresetSelector::indicator:unchecked:selected,
   /* make the icon slightly larger than default 16px */
   qproperty-iconSize: 20px;
   qproperty-icon: url(skin:/icon/ic_loop_48px.svg);
-  background-color: #d0d0d0;
+  background-color: #e8e8e8;
   border-radius: 2px;
   outline: none;
 }
 
 #CueDeleteButton:hover, #CueSavedLoopButton:hover {
-  background-color: #c3c3c3;
+  background-color: #d8d8d8;
 }
 
 #CueSavedLoopButton:checked {
-  background-color: #b3e2f9;
+  background-color: #00aaff;
 }
 
 WRateRange {

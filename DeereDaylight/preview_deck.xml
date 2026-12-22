@@ -94,14 +94,14 @@
                     <Size>me,30f</Size>
                     <BgColor></BgColor>
                     <PlayedOverlayColor>#88ffffff</PlayedOverlayColor>
-                    <SignalHighColor>#d9a800</SignalHighColor>
+                    <SignalHighColor>#c48f00</SignalHighColor>
                     <SignalMidColor>#0099FF</SignalMidColor>
                     <SignalLowColor>#FF0035</SignalLowColor>
                     <SignalRGBHighColor></SignalRGBHighColor>
                     <SignalRGBMidColor></SignalRGBMidColor>
                     <SignalRGBLowColor></SignalRGBLowColor>
                     <SignalColor>#FF8000</SignalColor>
-                    <PlayPosColor>#00a600</PlayPosColor>
+                    <PlayPosColor>#008c00</PlayPosColor>
                     <ShowCueTimes>false</ShowCueTimes>
                     <DefaultMark>
                       <Align>bottom</Align>

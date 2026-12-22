@@ -1,10 +1,10 @@
 <!DOCTYPE skin>
 <skin>
   <manifest>
-    <title>Deere Daylight</title>
+    <title>Deere Daylight v2</title>
     <author>Based on Deere by RJ Ryan, S.Brandt</author>
-    <version>1.0.0</version>
-    <description>A bright daytime variant of Deere: light panels, dark text, same layout.</description>
+    <version>2.0.0</version>
+    <description>A high-contrast, saturated variant of Deere Daylight: vivid controls and deeper text.</description>
     <language>en</language>
     <license>Creative Commons Attribution, Share-Alike 3.0 Unported</license>
     <attributes>
@@ -143,7 +143,7 @@
       <SetVariable name="i">1</SetVariable>
       <!-- Traditional Blue -->
       <SetVariable name="DeckSignalColor">#007BCD</SetVariable>
-      <SetVariable name="DeckBackgroundColor">#e6e9ee</SetVariable>
+      <SetVariable name="DeckBackgroundColor">#f7fafc</SetVariable>
       <SetVariable name="PlayedOverlayColor">#b8ffffff</SetVariable>
     </Template>
 
@@ -151,7 +151,7 @@
       <SetVariable name="i">2</SetVariable>
       <!-- Traditional Orange -->
       <SetVariable name="DeckSignalColor">#E67A00</SetVariable>
-      <SetVariable name="DeckBackgroundColor">#e6e9ee</SetVariable>
+      <SetVariable name="DeckBackgroundColor">#f7fafc</SetVariable>
       <SetVariable name="PlayedOverlayColor">#b8ffffff</SetVariable>
     </Template>
 
@@ -159,7 +159,7 @@
       <SetVariable name="i">3</SetVariable>
       <!-- Violet -->
       <SetVariable name="DeckSignalColor">#B500B5</SetVariable>
-      <SetVariable name="DeckBackgroundColor">#e4e3f3</SetVariable>
+      <SetVariable name="DeckBackgroundColor">#f8f7fd</SetVariable>
       <SetVariable name="PlayedOverlayColor">#b8ffffff</SetVariable>
     </Template>
 
@@ -167,7 +167,7 @@
       <SetVariable name="i">4</SetVariable>
       <!-- Lime -->
       <SetVariable name="DeckSignalColor">#AABD00</SetVariable>
-      <SetVariable name="DeckBackgroundColor">#e4e3f3</SetVariable>
+      <SetVariable name="DeckBackgroundColor">#f8f7fd</SetVariable>
       <SetVariable name="PlayedOverlayColor">#b8ffffff</SetVariable>
     </Template>
 
